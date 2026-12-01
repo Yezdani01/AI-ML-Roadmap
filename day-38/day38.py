@@ -59,6 +59,8 @@ print(response)
 
 # LangGraph can generate a Mermaid representation of your workflow.
 print(app.get_graph().draw_mermaid())
+
+
 with open("graph.png", "wb") as f:
     f.write(
         app.get_graph().draw_mermaid_png()
