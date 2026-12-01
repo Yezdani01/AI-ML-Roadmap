@@ -3,3 +3,8 @@ pysqltest/
 *.venv
 *.vscode
 *__pycache__
+
+
+chroma_db/
+
+**/python_notes.pdf
