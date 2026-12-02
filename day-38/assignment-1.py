@@ -36,7 +36,7 @@ app = graph.compile()
 
 
 response = app.invoke({
-    "number":5
+    "number":10
 })
 
 print(response)
