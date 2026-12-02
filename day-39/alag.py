@@ -1,6 +1,10 @@
 from langgraph.checkpoint.sqlite import SqliteSaver
-memory = InMemorySaver()
 
+config = {
+    "configurable": {
+        "thread_id": "chat_1"
+    }
+}
 
 with SqliteSaver.from_conn_string(
     "checkpoints.sqlite"
