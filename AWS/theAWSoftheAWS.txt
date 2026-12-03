@@ -1,0 +1,16 @@
+        AWS service	        Simple meaning
+====================================================================
+        EC2	                Rent a computer
+        S3	                Store files, images and videos
+        IAM	                Manage users and permissions
+        VPC	                Create your own private network
+        Lambda	            Run code without managing a server
+        CloudWatch	        Monitor applications and logs
+        Route 53	        Manage domain names and DNS
+        CloudFront	        Deliver content faster worldwide
+        ECR	                Store Docker images
+        Secrets Manager	    Securely store passwords and API keys
+        Security Groups	    Firewall for your resources
+        Cost Explorer	    Understand your AWS expenses
+
+
