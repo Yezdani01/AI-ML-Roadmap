@@ -1,3 +1,13 @@
+2. What is AWS?
+AWS stands for Amazon Web Services.
+
+It is a cloud computing platform provided by Amazon.
+
+Instead of purchasing physical servers, you rent computing resources according to your requirements.
+
+Here is what each AWS service in your roadmap actually does.
+
+
         AWS service	        Simple meaning
 ====================================================================
         EC2	                Rent a computer
@@ -12,5 +22,47 @@
         Secrets Manager	    Securely store passwords and API keys
         Security Groups	    Firewall for your resources
         Cost Explorer	    Understand your AWS expenses
+
+
+
+
+3. Types of cloud computing
+There are three important service models.
+
+
+IaaS — Infrastructure as a Service
+AWS provides a virtual computer. You install Python, PostgreSQL, FastAPI and everything else.
+
+Example: AWS EC2.
+PaaS — Platform as a Service
+The provider manages the underlying server and runtime platform. You primarily focus on your application code.
+
+Example: Heroku, Google App Engine.
+SaaS — Software as a Service
+Everything is already developed and managed. You simply use the application.
+
+Example: Gmail, ChatGPT, Google Docs.
+What is serverless?
+You provide a function, and AWS executes it whenever required. You don't have to manage the underlying server.
+
+Example: AWS Lambda.
+
+
+4. AWS Regions and Availability Zones
+AWS has data centres across the world.
+
+Region: A geographical area where AWS operates infrastructure.
+
+Examples:
+Region	            Region code
+Mumbai	            ap-south-1
+Hyderabad	        ap-south-2
+Singapore	        ap-southeast-1
+Northern Virginia	us-east-1
+
+Availability Zone (AZ): An isolated infrastructure location within a region, consisting of one or more data centres.
+
+Why do we need multiple availability zones? If infrastructure in one AZ fails, an application deployed across multiple AZs can continue operating.
+
 
 
