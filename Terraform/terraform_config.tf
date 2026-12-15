@@ -12,7 +12,7 @@ provider "aws"{
 }
 
 resource "aws_instance" "myserver" {
-    ami = "ami-02fdadsfa94d"
+    ami = "ami-02fdadsfa94d" #our ami
     instance_type = "t3.micro"
 
     tags = {
