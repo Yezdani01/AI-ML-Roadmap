@@ -8,3 +8,9 @@ pysqltest/
 chroma_db/
 
 **/python_notes.pdf
+
+AWS/video-screen-shots
+
+
+*/.terraform
+*/.terraform.lock.hcl
