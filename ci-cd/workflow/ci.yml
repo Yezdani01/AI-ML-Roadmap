@@ -1,3 +1,4 @@
+
 name: CI/CD
 
 on:
@@ -7,39 +8,46 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+
     steps:
-      -name: Get the code
-      uses:  actions/checkout@26
-      -name: set up node.js
-      uses: actions/setup-node@v7
-      with:
-        node-version: 22
-      -name: Run the tests
-      uses: node --test
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Run the tests
+        run: node --test
+
   deploy:
-  needs: test
-  runs-on: ubuntu-latest
-  permissions:
-    contents: read
-    pages: write
-    id-token: write
-  environment:
-    name: github-pages
-    url: ${{ steps.deployment.outputs.page_url }}
-  steps:
-    - name: Get the code
-      uses: actions/checkout@v6
+    needs: test
+    runs-on: ubuntu-latest
 
-    - name: Keep only the website
-      run: |
-        mkdir public
-        cp index.html excuse.js public/
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
 
-    - name: Upload the website
-      uses: actions/upload-pages-artifact@v5
-      with:
-        path: public
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
-    - name: Deploy to GitHub Pages
-      id: deployment
-      uses: actions/deploy-pages@v5
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Keep only the website
+        run: |
+          mkdir public
+          cp index.html excuse.js public/
+
+      - name: Upload the website
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
